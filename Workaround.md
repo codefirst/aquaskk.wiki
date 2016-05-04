@@ -19,3 +19,10 @@
 確定文字を挿入する前に、未確定文字を挿入する。
 
 ▽モードを経由しない入力モード(例: ひらかなモード)が動作しないアプリケーションに対して有効であることがある。
+
+### 初期値
+以下のPull requestの内容を初期値として持っている。
+
+ * https://github.com/codefirst/aquaskk/pull/45
+ * https://github.com/codefirst/aquaskk/pull/25
+ * https://github.com/codefirst/aquaskk/pull/13
