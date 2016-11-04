@@ -2,7 +2,7 @@
 
 ### 設定画面
 
-<img width="480" alt="preferences" src="https://cloud.githubusercontent.com/assets/9650/15000827/94945664-11cd-11e6-8c81-3a895b125f84.png">
+<img width="480" alt="preferences" src="https://cloud.githubusercontent.com/assets/9650/19874546/5d9dacb2-a009-11e6-88c1-dd3f879a1528.png">
 
 ### 互換性設定の意味
 #### Bundle Identifier
@@ -19,6 +19,11 @@
 確定文字を挿入する前に、未確定文字を挿入する。
 
 ▽モードを経由しない入力モード(例: ひらかなモード)が動作しないアプリケーションに対して有効であることがある。
+
+#### 入力ソース同期
+AquaSKKの制御外で入力モードが変更されることがあるので、SKKの入力モードをそれにあわせて変更する。
+
+例えば、KarabinerのInputSource変更を使うと発生する。
 
 ### 初期値
 以下のPull requestの内容を初期値として持っている。
